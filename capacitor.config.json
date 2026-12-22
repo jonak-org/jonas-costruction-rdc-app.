@@ -1,0 +1,8 @@
+{
+"appId": "cd.rdc.jonasconstruction",
+"appName": "JONAS CONSTRUCTION RDC",
+"webDir": "dist",
+"server": {
+"androidScheme": "https"
+}
+}
